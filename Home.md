@@ -5,7 +5,7 @@ Dienstag, 13.01.26
 - Joshua: Datenbank einrichten/Repository erstellen, Salih & Lara: Anforderungen zusammenstellen, Rubiha: Maven & CI einrichten 
 
 2. Was haben wir gelernt?
-- Kurs besprochen wie git funktioniert
+- Kurz besprochen wie git funktioniert
 
 3. Was sollten wir beim nächsten Mal anders machen?
 - wir würden beim nächsten Mal schonmal mit dem Coden anfangen
